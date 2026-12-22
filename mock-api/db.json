@@ -1,0 +1,47 @@
+{
+  "users": [
+    { "id": 1, "name": "Demo User", "email": "demo@utsav.com", "password": "123456", "phone": "9800000000" }
+  ],
+  "categories": [
+    { "id": 1, "name": "Music" },
+    { "id": 2, "name": "Tech" },
+    { "id": 3, "name": "Festival" },
+    { "id": 4, "name": "Sports" }
+  ],
+  "events": [
+    {
+      "id": 1, "title": "Kathmandu Music Fest", "categoryId": 1,
+      "description": "Live performances by top Nepali bands.",
+      "venue": "Tundikhel, Kathmandu", "date": "2027-01-15", "time": "16:00",
+      "price": 1500, "totalSeats": 500, "availableSeats": 320,
+      "imageUrl": "https://picsum.photos/seed/music/600/400", "organizer": "Utsav Events"
+    },
+    {
+      "id": 2, "title": "Nepal Tech Summit 2027", "categoryId": 2,
+      "description": "Talks on AI, cloud and startups.",
+      "venue": "Hotel Annapurna, Kathmandu", "date": "2027-02-05", "time": "10:00",
+      "price": 2000, "totalSeats": 300, "availableSeats": 120,
+      "imageUrl": "https://picsum.photos/seed/tech/600/400", "organizer": "TechNepal"
+    },
+    {
+      "id": 3, "title": "Holi Color Festival", "categoryId": 3,
+      "description": "Colors, music and food.",
+      "venue": "Basantapur Durbar Square", "date": "2027-03-14", "time": "11:00",
+      "price": 500, "totalSeats": 1000, "availableSeats": 870,
+      "imageUrl": "https://picsum.photos/seed/holi/600/400", "organizer": "City Club"
+    },
+    {
+      "id": 4, "title": "Futsal Championship", "categoryId": 4,
+      "description": "Inter-college futsal tournament.",
+      "venue": "Dhuku Futsal, Lalitpur", "date": "2027-01-28", "time": "08:00",
+      "price": 300, "totalSeats": 200, "availableSeats": 45,
+      "imageUrl": "https://picsum.photos/seed/futsal/600/400", "organizer": "Sports Nepal"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1, "userId": 1, "eventId": 1, "seats": 2, "totalAmount": 3000,
+      "status": "CONFIRMED", "bookedAt": "2026-12-20T10:30:00"
+    }
+  ]
+}
