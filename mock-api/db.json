@@ -1,6 +1,6 @@
 {
   "users": [
-    { "id": 1, "name": "Demo User", "email": "demo@utsav.com", "password": "123456", "phone": "9800000000" }
+    { "id": 1, "name": "Demo User", "email": "demo@gatherly.com", "password": "123456", "phone": "9800000000" }
   ],
   "categories": [
     { "id": 1, "name": "Music" },
@@ -14,7 +14,7 @@
       "description": "Live performances by top Nepali bands.",
       "venue": "Tundikhel, Kathmandu", "date": "2027-01-15", "time": "16:00",
       "price": 1500, "totalSeats": 500, "availableSeats": 320,
-      "imageUrl": "https://picsum.photos/seed/music/600/400", "organizer": "Utsav Events"
+      "imageUrl": "https://picsum.photos/seed/music/600/400", "organizer": "Gatherly Events"
     },
     {
       "id": 2, "title": "Nepal Tech Summit 2027", "categoryId": 2,

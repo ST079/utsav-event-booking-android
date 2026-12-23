@@ -1,8 +1,8 @@
-package com.kusum.utsav;
+package com.kusum.gatherly;
 
 import android.app.Application;
 import dagger.hilt.android.HiltAndroidApp;
 
 @HiltAndroidApp
-public class UtsavApp extends Application {
+public class GatherlyApp extends Application {
 }

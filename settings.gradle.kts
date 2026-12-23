@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Utsav"
+rootProject.name = "Gatherly"
 include(":app")
  

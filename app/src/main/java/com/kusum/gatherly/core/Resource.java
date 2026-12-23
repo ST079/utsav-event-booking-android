@@ -1,4 +1,4 @@
-package com.kusum.utsav.core;
+package com.kusum.gatherly.core;
 
 // wraps data for the UI: LOADING, SUCCESS (With data) or ERROR (with a message).
 public class Resource<T> {

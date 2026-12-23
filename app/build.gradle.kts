@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.kusum.utsav"
+    namespace = "com.kusum.gatherly"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.kusum.utsav"
+        applicationId = "com.kusum.gatherly"
         minSdk = 25
         targetSdk = 37
         versionCode = 1

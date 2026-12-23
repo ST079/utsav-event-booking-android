@@ -1,4 +1,4 @@
-package com.kusum.utsav.presentation;
+package com.kusum.gatherly.presentation;
 
 import android.os.Bundle;
 
@@ -8,7 +8,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.kusum.utsav.R;
+import com.kusum.gatherly.R;
 
 import dagger.hilt.android.AndroidEntryPoint;
 

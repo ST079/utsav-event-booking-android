@@ -1,4 +1,4 @@
-package com.kusum.utsav;
+package com.kusum.gatherly;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.kusum.utsav", appContext.getPackageName());
+        assertEquals("com.kusum.gatherly", appContext.getPackageName());
     }
 }
